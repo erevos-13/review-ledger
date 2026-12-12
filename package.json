@@ -1,0 +1,64 @@
+{
+  "name": "review-ledger",
+  "version": "0.1.0",
+  "description": "The other half of the throughput dashboard: measure how much of your merged PR flow a human actually reviewed.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Orfeas Voutsaridis",
+  "homepage": "https://github.com/erevos-13/review-ledger#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erevos-13/review-ledger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/erevos-13/review-ledger/issues"
+  },
+  "keywords": [
+    "code-review",
+    "github",
+    "gh",
+    "pull-requests",
+    "metrics",
+    "mcp",
+    "ai"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "review-ledger": "dist/cli.js",
+    "review-ledger-mcp": "dist/mcp.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^4.1.12"
+  }
+}
