@@ -1,0 +1,526 @@
+[
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDE=",
+      "is_bot": false,
+      "login": "jdoe",
+      "name": "Jane Doe"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO0459a38f7f4facd2",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-02T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2001#issuecomment-3366923830",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO39f1e219b3bdbc88",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-02T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2001#issuecomment-203508894",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2001,
+    "reviews": [
+      {
+        "id": "PRR_kwDO4c69f41202633241",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-02T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "ea91ce7ac2b419087b9687c8650f9816439ae927"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDI=",
+      "is_bot": false,
+      "login": "msmith",
+      "name": "Mark Smith"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDOe1741c36ab824bd8",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-03T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2002#issuecomment-1162957401",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO03d992a28ef1415a",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-03T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2002#issuecomment-74917606",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2002,
+    "reviews": [
+      {
+        "id": "PRR_kwDO1814a5f270678e9e",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-03T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "9ba5a8e14a19177b514761a1545dfc4ba92cec1a"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDE=",
+      "is_bot": false,
+      "login": "jdoe",
+      "name": "Jane Doe"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO2bc2878eb03c4f38",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-04T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2003#issuecomment-1904383610",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDOfa31eaeeba2ffca9",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-04T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2003#issuecomment-1344798954",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2003,
+    "reviews": [
+      {
+        "id": "PRR_kwDO0c60bddeb6e829c0",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-04T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "28a01feef6b5abd0ae9d2f29ed8eb0d6a480be09"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDI=",
+      "is_bot": false,
+      "login": "msmith",
+      "name": "Mark Smith"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO26ec9b3f4edb54e7",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-05T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2004#issuecomment-4275655634",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO5b0f6377ac269d28",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-05T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2004#issuecomment-1913832154",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2004,
+    "reviews": [
+      {
+        "id": "PRR_kwDO2b6eb17b0bb86185",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-05T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "5b0dce797154c384d52a3720e65833c8afb3072f"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDI=",
+      "is_bot": false,
+      "login": "msmith",
+      "name": "Mark Smith"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO4799732bafe76f42",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-06T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2005#issuecomment-2778787634",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO7342c0f855a6df78",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-06T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2005#issuecomment-926220987",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2005,
+    "reviews": [
+      {
+        "id": "PRR_kwDOeed92457cd72e48a",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-06T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "856908e2961733462831325a9b999d3e45457639"
+        }
+      },
+      {
+        "id": "PRR_kwDOcc0df05dd9c940f1",
+        "author": {
+          "login": "jdoe"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-06T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "856908e2961733462831325a9b999d3e45457639"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDE=",
+      "is_bot": false,
+      "login": "jdoe",
+      "name": "Jane Doe"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO4571e92565b5efaa",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-07T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2006#issuecomment-1954203718",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO9d0b15119464e1d4",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-07T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2006#issuecomment-2370074762",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2006,
+    "reviews": [
+      {
+        "id": "PRR_kwDOa3565e225ad78a04",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-07T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "054c393d33a99204f382f81dcb0b57acd7caca54"
+        }
+      },
+      {
+        "id": "PRR_kwDO0a4d5f4471d50fb2",
+        "author": {
+          "login": "msmith"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-07T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "054c393d33a99204f382f81dcb0b57acd7caca54"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDI=",
+      "is_bot": false,
+      "login": "msmith",
+      "name": "Mark Smith"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO2e551e469171d086",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-08T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2007#issuecomment-175126933",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO14a383fe57e1fae2",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-08T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2007#issuecomment-3643486609",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO37408ec6d80feb0e",
+        "author": {
+          "login": "jdoe"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "Looks good, one nit below.",
+        "createdAt": "2026-12-08T02:12:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2007#issuecomment-1488768413",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2007,
+    "reviews": [
+      {
+        "id": "PRR_kwDOb97ac63fb5c77cb0",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-08T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "5668990de23038a425964c56fae0bac2c2596d89"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjIwMDAwMDE=",
+      "is_bot": false,
+      "login": "jdoe",
+      "name": "Jane Doe"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDOe7a17acf9de24c9a",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "<!-- __TEST_REPORT__ -->\n## Tests Passed\n",
+        "createdAt": "2026-12-01T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2008#issuecomment-269960352",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO5d3c29816e0a1702",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "[ACME Cloud] Preview deployment ready.\n\n| Project | Status | Preview |\n| --- | --- | --- |\n| storefront | Ready | https://storefront-git-pr.acme.app |\n",
+        "createdAt": "2026-12-01T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/storefront/pull/2008#issuecomment-2045915846",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 2008,
+    "reviews": [
+      {
+        "id": "PRR_kwDOd1fd58bb33372697",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "Deployment checks passed.",
+        "submittedAt": "2026-12-01T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "c698502fa71a4eded9bdffd3c9c039af15df3b25"
+        }
+      },
+      {
+        "id": "PRR_kwDO37ec3eac34a50c68",
+        "author": {
+          "login": "acme-cloud"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "body": "",
+        "submittedAt": "2026-12-01T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "c698502fa71a4eded9bdffd3c9c039af15df3b25"
+        }
+      }
+    ]
+  }
+]

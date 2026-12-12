@@ -1,0 +1,529 @@
+[
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDE=",
+      "is_bot": false,
+      "login": "alice",
+      "name": "Alice Martin"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO743a25eacd3312db",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-06T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/101#issuecomment-1514137467",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 101,
+    "reviews": [
+      {
+        "id": "PRR_kwDOb45bc20cf0e9e932",
+        "author": {
+          "login": "bob"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-06T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "352f593acd3402e3d48bb1c789d62c635d7829f0"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDE=",
+      "is_bot": false,
+      "login": "alice",
+      "name": "Alice Martin"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO42e88f662fe59610",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-07T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/102#issuecomment-1844986617",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 102,
+    "reviews": [
+      {
+        "id": "PRR_kwDO4896a2bc311a0c02",
+        "author": {
+          "login": "carol"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-07T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "ad32e1fdd9777d5132442a11cda950ff082b791a"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDI=",
+      "is_bot": false,
+      "login": "bob",
+      "name": "Bob Okafor"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDOd7ce53fbc7a5e68d",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-08T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/103#issuecomment-3310853486",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 103,
+    "reviews": [
+      {
+        "id": "PRR_kwDO7f66378bc3ea0ffa",
+        "author": {
+          "login": "coderabbitai"
+        },
+        "authorAssociation": "NONE",
+        "body": "**Actionable comments posted: 2**\n\n<details>\u2026</details>",
+        "submittedAt": "2026-12-08T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "6b7dae265168ad9d9e14ee070e0bf478529adc08"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "BOT_2639b37ddd2e6b",
+      "is_bot": true,
+      "login": "app/dependabot",
+      "name": ""
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO6a95fcfd4fabe3b7",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-01T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/104#issuecomment-4027346016",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 104,
+    "reviews": []
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDM=",
+      "is_bot": false,
+      "login": "carol",
+      "name": "Carol Ng"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO5e468d545ab3efff",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-02T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/105#issuecomment-390479982",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 105,
+    "reviews": [
+      {
+        "id": "PRR_kwDO6a72b7553b7b1dbb",
+        "author": {
+          "login": "dave"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "Please handle the empty list case.",
+        "submittedAt": "2026-12-02T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "CHANGES_REQUESTED",
+        "commit": {
+          "oid": "d992c5aa65b9b300a3fc354daf97fe683fcc295a"
+        }
+      },
+      {
+        "id": "PRR_kwDO5d20f888a1e6d6b1",
+        "author": {
+          "login": "dave"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-02T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "d992c5aa65b9b300a3fc354daf97fe683fcc295a"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDQ=",
+      "is_bot": false,
+      "login": "dave",
+      "name": "Dave Petrov"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO1f459d9228d3e5b9",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-03T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/106#issuecomment-3557525874",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 106,
+    "reviews": [
+      {
+        "id": "PRR_kwDOb8a4b5392b27d7c2",
+        "author": {
+          "login": "alice"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "LGTM, nice cleanup",
+        "submittedAt": "2026-12-03T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "df8e8ff1b154646272c1c220f0c815b351d52f3a"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDE=",
+      "is_bot": false,
+      "login": "alice",
+      "name": "Alice Martin"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO94fc6113cb9e884c",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-04T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/107#issuecomment-2174773338",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 107,
+    "reviews": [
+      {
+        "id": "PRR_kwDO0b90ab77b1086735",
+        "author": {
+          "login": "alice"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "Self-note: revisit naming",
+        "submittedAt": "2026-12-04T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "e252b640fdfc27c47509af51a4c2123aa2351cfa"
+        }
+      },
+      {
+        "id": "PRR_kwDOdbb8ddaf20480236",
+        "author": {
+          "login": "copilot-pull-request-reviewer"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Pull Request Overview\n\nThis PR refactors\u2026",
+        "submittedAt": "2026-12-04T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "e252b640fdfc27c47509af51a4c2123aa2351cfa"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDI=",
+      "is_bot": false,
+      "login": "bob",
+      "name": "Bob Okafor"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO07c86e667b79a5cf",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-05T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/108#issuecomment-2579723573",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO4d1f05d9302885de",
+        "author": {
+          "login": "carol"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "Can we add a test for the timeout path?",
+        "createdAt": "2026-12-05T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/108#issuecomment-1066454437",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 108,
+    "reviews": []
+  },
+  {
+    "author": {
+      "id": "BOT_982f8cf0316f08",
+      "is_bot": true,
+      "login": "app/renovate",
+      "name": ""
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO2559415d557ccb9e",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-06T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/109#issuecomment-3787546903",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 109,
+    "reviews": [
+      {
+        "id": "PRR_kwDO4cf24876fd87bb77",
+        "author": {
+          "login": "bob"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-06T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "5a3d5561628a0789d464799ded10718f5e65ae50"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDM=",
+      "is_bot": false,
+      "login": "carol",
+      "name": "Carol Ng"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO3f95db49e0e2dbce",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-07T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/110#issuecomment-630975938",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 110,
+    "reviews": [
+      {
+        "id": "PRR_kwDO198158df7fcaf820",
+        "author": {
+          "login": "release-bot"
+        },
+        "authorAssociation": "NONE",
+        "body": "",
+        "submittedAt": "2026-12-07T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "5a172efe2379e99e4259048558821a2b8086053f"
+        }
+      }
+    ]
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDQ=",
+      "is_bot": false,
+      "login": "dave",
+      "name": "Dave Petrov"
+    },
+    "comments": [],
+    "number": 111,
+    "reviews": []
+  },
+  {
+    "author": {
+      "id": "MDQ6VXNlcjEwMDAwMDE=",
+      "is_bot": false,
+      "login": "alice",
+      "name": "Alice Martin"
+    },
+    "comments": [
+      {
+        "id": "IC_kwDO0e6955b68744ea42",
+        "author": {
+          "login": "github-actions"
+        },
+        "authorAssociation": "NONE",
+        "body": "## Tests Passed\n\nCommit: abc123\n[View workflow run](https://github.com/acme/widgets/actions/runs/1)\n",
+        "createdAt": "2026-12-01T00:10:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/112#issuecomment-2787872858",
+        "viewerDidAuthor": false
+      },
+      {
+        "id": "IC_kwDO107fba15baea320f",
+        "author": {
+          "login": "alice"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "Merging after green CI.",
+        "createdAt": "2026-12-01T01:11:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/acme/widgets/pull/112#issuecomment-3896881781",
+        "viewerDidAuthor": false
+      }
+    ],
+    "number": 112,
+    "reviews": [
+      {
+        "id": "PRR_kwDOa5ba3d7b51688789",
+        "author": {
+          "login": "bob"
+        },
+        "authorAssociation": "MEMBER",
+        "body": "",
+        "submittedAt": "2026-12-01T10:20:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "APPROVED",
+        "commit": {
+          "oid": "9c677d4bcc18336d1624782a83bce22f45f17834"
+        }
+      },
+      {
+        "id": "PRR_kwDOa4e616922ff33e8c",
+        "author": {
+          "login": "coderabbitai"
+        },
+        "authorAssociation": "NONE",
+        "body": "Walkthrough: no issues found.",
+        "submittedAt": "2026-12-01T11:21:00Z",
+        "includesCreatedEdit": false,
+        "reactionGroups": [],
+        "state": "COMMENTED",
+        "commit": {
+          "oid": "9c677d4bcc18336d1624782a83bce22f45f17834"
+        }
+      }
+    ]
+  }
+]
