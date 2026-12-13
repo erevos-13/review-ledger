@@ -162,17 +162,6 @@ Claude Code:
 claude mcp add review-ledger -e BOTS=my-deploy-app -- review-ledger-mcp
 ```
 
-Hermes (`~/.hermes/config.yaml`, or a profile's `config.yaml`):
-
-```yaml
-mcp_servers:
-  review-ledger:
-    command: review-ledger-mcp
-    env:
-      BOTS: my-deploy-app,my-preview-app
-    enabled: true
-```
-
 ## How classification works
 
 For each merged PR:
