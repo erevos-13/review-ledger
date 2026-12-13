@@ -108,6 +108,8 @@ AI/bot review only:         46%
 no review at all:           0%
 ```
 
+What the second run says: in this sample, nearly half of the merged PRs (46%) were seen only by automation, and a person wrote something on fewer than one in five (18%). It's 50 PRs from one repo over 12 days, and the classification is a lower-bound approximation (see [Caveats](#caveats)), so read it as a signal to check, not a verdict on the project. The point is the method: the first number looked perfect until the bot list was fixed.
+
 With `--format markdown --min-human 80`:
 
 ```markdown
